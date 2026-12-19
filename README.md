@@ -5,6 +5,6 @@ A data-driven project simulating reservoir dynamic changes before and after COâ‚
 
 ## Dashboard Highlights
 
-![Tableau Dashboard Preview](assets/dashboard-preview.png)
+<img width="1142" height="522" alt="Dashboard 1" src="https://github.com/user-attachments/assets/ae60b950-41b8-4b2e-9597-4717d825a232" />
 
 ðŸ”— **[Open Interactive Dashboard on Tableau Public](https://public.tableau.com/views/ComparisonofreservoirparametersbeforeandafterCO2injection/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
